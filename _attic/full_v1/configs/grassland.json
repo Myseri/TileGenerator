@@ -1,0 +1,37 @@
+{
+  "seed": 1234,
+  "tile_size": 128,
+  "out": "output",
+  "macro": 6,
+  "depths": 4,
+  "map": { "w": 20, "h": 20 },
+  "decorations": true,
+  "godot": true,
+  "params": {
+    "texel_bands": 6,
+    "texel_dither": 0.85,
+    "texel_max_res": 64,
+    "detail_strength": 0.20,
+    "brush_density": 0.06,
+    "brush_strength": 0.85,
+    "boundary_wiggle": 0.30,
+    "boundary_softness": 0.10,
+    "boundary_bleed": 0.22
+  },
+  "biome": {
+    "name": "grassland",
+    "terrains": ["grass", "dirt", "water"],
+    "transitions": [["grass", "dirt"], ["grass", "water"], ["dirt", "water"]],
+    "precedence": { "grass": 0, "dirt": 1, "water": 2 },
+    "palettes": {
+      "grass": { "shadow": [58, 86, 46], "base": [96, 132, 66], "highlight": [150, 184, 104] },
+      "dirt":  { "shadow": [86, 64, 44], "base": [132, 100, 66], "highlight": [176, 142, 100] },
+      "water": { "shadow": [28, 58, 92], "base": [46, 92, 138], "highlight": [96, 150, 190] }
+    },
+    "noise": {
+      "grass": { "tone_period": 4, "tone_octaves": 4, "grain_period": 16, "grain_octaves": 5, "tone_strength": 0.5, "grain_strength": 0.28 },
+      "dirt":  { "tone_period": 5, "tone_octaves": 4, "grain_period": 14, "grain_octaves": 5, "tone_strength": 0.45, "grain_strength": 0.30 },
+      "water": { "tone_period": 3, "tone_octaves": 4, "grain_period": 10, "grain_octaves": 5, "tone_strength": 0.40, "grain_strength": 0.18 }
+    }
+  }
+}

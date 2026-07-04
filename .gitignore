@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+
+# Test / tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Generated tileset output (regenerate with `tilegen`)
+output/
+output_*/
+objects_out/
+*.out/
+
+# Godot import artifacts (if a validation/demo project is created here)
+.godot/
+*.import
+
+# OS
+.DS_Store

@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tilegen"
+description = "Procedural HD-2D isometric tileset generator"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Jonathan Martin", email = "jonathan.martin@freeman.com" }]
+keywords = ["gamedev", "tileset", "isometric", "procedural", "godot", "hd-2d", "tactics"]
+dependencies = ["numpy>=1.24", "Pillow>=9.0"]
+dynamic = ["version"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Multimedia :: Graphics",
+    "Topic :: Games/Entertainment",
+]
+
+[project.urls]
+Homepage = "https://example.com/tilegen"
+
+[project.scripts]
+tilegen = "tilegen.cli:main"
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[tool.setuptools.packages.find]
+include = ["tilegen*"]
+
+[tool.setuptools.dynamic]
+version = { attr = "tilegen.__version__" }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

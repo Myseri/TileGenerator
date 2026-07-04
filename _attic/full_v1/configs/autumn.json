@@ -1,0 +1,17 @@
+{
+  "seed": 7,
+  "tile_size": 128,
+  "out": "output_autumn",
+  "depths": 4,
+  "map": { "w": 20, "h": 20 },
+  "comment": "A new biome from data only: warm golden grass + rusty dirt, water unchanged. Reuses the built-in noise profiles, overriding just the palettes.",
+  "biome": {
+    "name": "autumn",
+    "terrains": ["grass", "dirt", "water"],
+    "transitions": [["grass", "dirt"], ["grass", "water"], ["dirt", "water"]],
+    "palettes": {
+      "grass": { "shadow": [96, 86, 40], "base": [156, 128, 52], "highlight": [206, 176, 86] },
+      "dirt":  { "shadow": [92, 58, 38], "base": [140, 92, 56], "highlight": [182, 128, 84] }
+    }
+  }
+}
